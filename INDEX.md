@@ -53,6 +53,7 @@
 - [PART 1 · Composition of Parliament](other/Chapter-VI-Part-1.md)
 - [51. · Establishment of Parliament.](art-051.md)
 - [52. · Composition of the House of Representatives.](art-052.md)
+- [52A. · Additional seats for under-represented sex.](art-052A.md)
 - [53. · Qualifications for membership of House of Representatives.](art-053.md)
 - [54. · Disqualifications for membership of House of Representatives.](art-054.md)
 - [55. · Tenure of office of members.](art-055.md)

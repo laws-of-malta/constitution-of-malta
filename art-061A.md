@@ -6,6 +6,8 @@
 
 (a) establish the Island of Gozo together with the islands of the Maltese Archipelago other than the Island of Malta as one electoral division; and
 
-(b) apply the provisions of sub-articles (4) and (5) of article 61 of this Constitution only with reference to the voters and divisions on the Island of Malta without including in its calculations the division consisting of Gozo and the other islands of the Maltese Archipelago or the voters therein.
+(b) apply the provisions of sub-articles (4) and (5) of article 61 of this Constitution only with reference to the voters and divisions on the Island of Malta without including in its calculations the division consisting of Gozo and the other islands of the Maltese Archipelago or the voters therein:
+
+Provided that this paragraph shall not apply for the purpose of the first proviso of sub-article (2) of article 52A of the Constitution.
 
 (3) For the purposes of paragraph (b) of subarticle (2) of this article, when calculating the number of voters in each electoral division on the Island of Malta the total number of electoral divisions shall be the number of electoral divisions established by article 17 of the General Elections Act minus one.
