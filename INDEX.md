@@ -6,6 +6,7 @@
 - [3. · National Flag.](art-003.md)
 - [4. · National Anthem.](art-004.md)
 - [5. · Language.](art-005.md)
+- [5A. · Capital City.](art-005A.md)
 - [6. · Constitution to be supreme law.](art-006.md)
 - [CHAPTER II · Declaration of Principles](other/Chapter-II.md)
 - [7. · Right to work.](art-007.md)
